@@ -26,3 +26,5 @@ Excel-Dashboard.xlsm
 - Used Region Slicers for interactive filtering.
 - Used VBA to dynamically control dashboard PivotTables.
   
+## Dashboard Preview
+[Excel Sales Performance Dashboard](Dashboard.png)
